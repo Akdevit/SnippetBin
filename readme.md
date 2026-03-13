@@ -1,6 +1,4 @@
-# Here's Your **Ultra-Professional GitHub-Ready** `README.md`
 
-```markdown
 <div align="center">
 
 # SnippetBin
@@ -16,14 +14,10 @@ _Create, share, and manage code snippets with password protection, auto-expiry, 
 
 <br/>
 
-[Getting Started](#-getting-started) •
-[API Docs](#-api-documentation) •
-[Features](#-features) •
-[Contributing](#-contributing)
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/placeholder/snippetbin-banner.png" alt="SnippetBin Banner" width="700"/>
+[Getting Started](#getting-started) •
+[API Docs](#api-documentation) •
+[Features](#features) •
+[Contributing](#contributing)
 
 </div>
 
@@ -77,10 +71,8 @@ _Create, share, and manage code snippets with password protection, auto-expiry, 
 ---
 
 ## Project Structure
-```
 
-<pre>
-<code>
+```
 ├── src/
 │   ├── config/
 │   │   └── db.js
@@ -103,14 +95,11 @@ _Create, share, and manage code snippets with password protection, auto-expiry, 
 ├── plan.md
 ├── readme.md
 └── server.js
-</code>
-</pre>
-
-````
+```
 
 ---
 
-##  Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -118,12 +107,12 @@ _Create, share, and manage code snippets with password protection, auto-expiry, 
 - **MongoDB** running locally or MongoDB Atlas URI
 - **npm** or **yarn** package manager
 
-###  Clone the Repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/snippetbin.git
-cd snippetbin
-````
+git clone https://github.com/Akdevit/SnippetBin.git
+cd SnippetBin
+```
 
 ### Install Dependencies
 
@@ -143,13 +132,12 @@ MONGODB_URI=mongodb://localhost:27017/snippetbin
 ### Start the Server
 
 ```bash
-# Development (with auto-restart)
 npm start
+```
 
+### Server Running
 
-###  Server Running
-
-``
+```
  Server running on http://localhost:5000
  MongoDB connected successfully
 ```
@@ -181,7 +169,7 @@ http://localhost:5000/v1/api
 
 ---
 
-### Create Snippet
+### 1. Create Snippet
 
 ```http
 POST /v1/api/create
@@ -233,7 +221,7 @@ Content-Type: application/json
 
 ---
 
-### Get Snippet by Slug
+### 2. Get Snippet by Slug
 
 ```http
 GET /v1/api/snippets/:slug
@@ -257,7 +245,7 @@ GET /v1/api/snippets/:slug
 
 ---
 
-### Unlock Private Snippet
+### 3. Unlock Private Snippet
 
 ```http
 POST /v1/api/verify/:slug
@@ -283,7 +271,7 @@ Content-Type: application/json
 
 ---
 
-### Get All Snippets (Paginated)
+### 4. Get All Snippets (Paginated)
 
 ```http
 GET /v1/api/snippets?page=1&limit=10&search=javascript
@@ -299,7 +287,7 @@ GET /v1/api/snippets?page=1&limit=10&search=javascript
 
 ---
 
-### Update Snippet
+### 5. Update Snippet
 
 ```http
 PUT /v1/api/snippets/:id
@@ -327,7 +315,7 @@ Content-Type: application/json
 
 ---
 
-### Delete Snippet
+### 6. Delete Snippet
 
 ```http
 DELETE /v1/api/delete/:id
@@ -353,7 +341,10 @@ Client Request
   server.js (Entry Point)
       │
       ▼
-  snippet.routes.js (Route Matching)
+  snippet.route.js (Route Matching)
+      │
+      ▼
+  middleware (Access / Auth Check)
       │
       ▼
   snippet.controller.js (Business Logic)
@@ -426,12 +417,33 @@ baseURL = http://localhost:5000
 
 ---
 
-## 🌍 Environment Variables
+## Environment Variables
 
 | Variable      | Description               | Example                                |
 | ------------- | ------------------------- | -------------------------------------- |
 | `PORT`        | Server port number        | `5000`                                 |
 | `MONGODB_URI` | MongoDB connection string | `mongodb://localhost:27017/snippetbin` |
+
+---
+
+## Contributing
+
+Contributions are welcome!
+
+```bash
+# 1. Fork the repository
+
+# 2. Create a feature branch
+git checkout -b feature/amazing-feature
+
+# 3. Commit your changes
+git commit -m "Add amazing feature"
+
+# 4. Push to your branch
+git push origin feature/amazing-feature
+
+# 5. Open a Pull Request
+```
 
 ---
 
@@ -445,14 +457,14 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 **Abhishek Kumar**
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourusername)
+[![GitHub](https://img.shields.io/badge/GitHub-Akdevit-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akdevit)
+[![SnippetBin](https://img.shields.io/badge/Repo-SnippetBin-47A248?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akdevit/SnippetBin)
 
 ---
 
 <div align="center">
 
-### Star this repository if you found it helpful!
+###  Star this repository if you found it helpful!
 
 Built with ❤️ using **Node.js** & **MongoDB**
 
